@@ -1,0 +1,8 @@
+{
+  "metric": "Blender decoded RGBA RGB component float difference (same import mapping)",
+  "mean_abs": 1.1063456639703872e-07,
+  "max_abs": 0.007843196392059326,
+  "pct_pixels_any_channel_gt_0p02": 0.0,
+  "exact_pixel_equality": false,
+  "result": "PASS"
+}

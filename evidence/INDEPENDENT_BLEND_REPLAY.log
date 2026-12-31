@@ -1,0 +1,18 @@
+Actual Windows Blender 4.5.3 --disable-autoexec -b normalized-r2.blend --python-exit-code 1 -P validate.py -- --json INDEPENDENT_BLEND_RESULTS.json
+exit=0
+PASS safe-background-reopen
+PASS scene-native-timeline-camera-light
+PASS independent-editable-role-hierarchy
+PASS editable-native-animation
+PASS native-driver-dependencies
+PASS native-copy-track-constraints
+PASS editable-mesh-live-modifiers-materials
+PASS packed-resources-no-external-inputs
+PASS all-121-forward-evaluated-frames
+PASS all-121-reverse-evaluated-frames-memory-only
+PASS source-file-unchanged
+SUMMARY 11/11 groups
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+Read blend: "normalized-r2.blend"
+
+Blender quit

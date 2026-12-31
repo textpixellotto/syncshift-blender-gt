@@ -1,0 +1,13 @@
+PASS C0 actual file opens, exact timeline and disable-autoexec
+PASS C1 all resources loaded/self-contained
+PASS C2 native Phase keys and interpolation
+PASS C2 native actual drivers/constraints
+PASS C2 C4 actual 121 measured frames and endpoints
+PASS C2 native bevel and material independently editable
+Info: Saved copy as "buyer-reverse-privacy-r2.blend"
+PASS C4 controlled reverse temporary copy; no source overwrite
+BLENDER_BUYER_NORMAL 7/7 PASS
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+Read blend: "<ORDER_ROOT>\integration\delivery-privacy-r2-d18cf5c587f4437f8b0de293d59da4c9\normalized-r2.blend"
+
+Blender quit

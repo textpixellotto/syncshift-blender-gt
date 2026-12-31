@@ -1,0 +1,2 @@
+MEDIA_PASS 121 rendered PNGs; 120 H264 frames; 1280x720; 30fps; 4.0s; no audio track
+{"file": "preview.mp4", "bytes": 898677, "sha256": "201fb7066547407803fe01c1754eca5bb558ed68562b0f01828b3d9ecffdcac5", "tracks": [{"handler": "vide", "codec": "avc1", "width": 1280.0, "height": 720.0, "timescale": 15360, "duration_ticks": 61440, "duration_seconds": 4.0, "sample_count": 120, "sample_timing_ticks": 61440, "sample_fps": 30.0}], "audio_tracks": 0}

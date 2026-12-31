@@ -1,0 +1,327 @@
+{
+  "validator": "independent contract audit; not official/customer acceptance",
+  "blend": "SyncShift_GT.blend",
+  "sha256_before": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e",
+  "negative_control": "absent-constraint",
+  "groups": [
+    {
+      "name": "safe-background-reopen",
+      "status": "PASS",
+      "actual": {
+        "blender": "4.5.3 LTS",
+        "background": true,
+        "autoexec_disabled": true
+      }
+    },
+    {
+      "name": "scene-native-timeline-camera-light",
+      "status": "PASS",
+      "actual": {
+        "frame_start": 1,
+        "frame_end": 121,
+        "fps": 30,
+        "render_resolution": [
+          1280,
+          720,
+          100
+        ],
+        "camera": "Camera_Product_Orthographic",
+        "lights": [
+          "Key_Softbox_Warm",
+          "Fill_Softbox_Cool",
+          "Rim_Softbox"
+        ]
+      }
+    },
+    {
+      "name": "independent-editable-role-hierarchy",
+      "status": "PASS",
+      "actual": {
+        "scene_roles": [
+          "Phase",
+          "O",
+          "A",
+          "B",
+          "ConnectingRod",
+          "CrankArm",
+          "SliderBlock",
+          "PivotPin",
+          "CrankPin",
+          "SliderPin"
+        ],
+        "parents": {
+          "SliderBlock": "B",
+          "PivotPin": "O",
+          "CrankPin": "A",
+          "SliderPin": "B"
+        }
+      }
+    },
+    {
+      "name": "editable-native-animation",
+      "status": "PASS",
+      "actual": {
+        "action": "Phase_0_to_2pi_Linear",
+        "data_path": "[\"Phase\"]",
+        "keys": [
+          {
+            "frame": 1.0,
+            "value": 0.0,
+            "interpolation": "LINEAR"
+          },
+          {
+            "frame": 121.0,
+            "value": 6.2831854820251465,
+            "interpolation": "LINEAR"
+          }
+        ]
+      }
+    },
+    {
+      "name": "native-driver-dependencies",
+      "status": "PASS",
+      "actual": [
+        {
+          "object": "A",
+          "path": "location",
+          "index": 0,
+          "expression": "cos(p)",
+          "simple_expression": true,
+          "source": "Phase[\"Phase\"]"
+        },
+        {
+          "object": "A",
+          "path": "location",
+          "index": 1,
+          "expression": "sin(p)",
+          "simple_expression": true,
+          "source": "Phase[\"Phase\"]"
+        },
+        {
+          "object": "B",
+          "path": "location",
+          "index": 0,
+          "expression": "cos(p)+sqrt(9-sin(p)*sin(p))",
+          "simple_expression": true,
+          "source": "Phase[\"Phase\"]"
+        }
+      ]
+    },
+    {
+      "name": "native-copy-track-constraints",
+      "status": "FAIL",
+      "reason": "ConnectingRod: expected two native constraints"
+    },
+    {
+      "name": "editable-mesh-live-modifiers-materials",
+      "status": "PASS",
+      "actual": {
+        "core_parts": [
+          {
+            "object": "ConnectingRod",
+            "mesh": "ConnectingRod_EditableMesh",
+            "base_vertices": 8,
+            "base_polygons": 6,
+            "evaluated_polygons": 150,
+            "materials": [
+              "Rig_Rod_Copper"
+            ],
+            "live_modifiers": [
+              "BEVEL"
+            ],
+            "local_bounds": [
+              [
+                0.0,
+                3.0
+              ],
+              [
+                -0.10999999940395355,
+                0.10999999940395355
+              ],
+              [
+                -0.07000000029802322,
+                0.07000000029802322
+              ]
+            ]
+          },
+          {
+            "object": "CrankArm",
+            "mesh": "CrankArm_EditableMesh",
+            "base_vertices": 8,
+            "base_polygons": 6,
+            "evaluated_polygons": 150,
+            "materials": [
+              "Rig_Crank_Teal"
+            ],
+            "live_modifiers": [
+              "BEVEL"
+            ],
+            "local_bounds": [
+              [
+                0.0,
+                1.0
+              ],
+              [
+                -0.12999999523162842,
+                0.12999999523162842
+              ],
+              [
+                -0.07000000029802322,
+                0.07000000029802322
+              ]
+            ]
+          },
+          {
+            "object": "SliderBlock",
+            "mesh": "SliderBlock_EditableMesh",
+            "base_vertices": 8,
+            "base_polygons": 6,
+            "evaluated_polygons": 150,
+            "materials": [
+              "Rig_Slider_Blue"
+            ],
+            "live_modifiers": [
+              "BEVEL"
+            ],
+            "local_bounds": [
+              [
+                -0.4399999976158142,
+                0.4399999976158142
+              ],
+              [
+                -0.36000001430511475,
+                0.36000001430511475
+              ],
+              [
+                -0.27000001072883606,
+                0.030000006780028343
+              ]
+            ]
+          },
+          {
+            "object": "PivotPin",
+            "mesh": "PivotPin_EditableMesh",
+            "base_vertices": 80,
+            "base_polygons": 42,
+            "evaluated_polygons": 282,
+            "materials": [
+              "Rig_Pins_Brass"
+            ],
+            "live_modifiers": [
+              "BEVEL"
+            ],
+            "local_bounds": [
+              [
+                -0.2199999988079071,
+                0.2199999988079071
+              ],
+              [
+                -0.2199999988079071,
+                0.2199999988079071
+              ],
+              [
+                -0.17000000178813934,
+                0.17000000178813934
+              ]
+            ]
+          },
+          {
+            "object": "CrankPin",
+            "mesh": "CrankPin_EditableMesh",
+            "base_vertices": 80,
+            "base_polygons": 42,
+            "evaluated_polygons": 282,
+            "materials": [
+              "Rig_Pins_Brass"
+            ],
+            "live_modifiers": [
+              "BEVEL"
+            ],
+            "local_bounds": [
+              [
+                -0.15000000596046448,
+                0.15000000596046448
+              ],
+              [
+                -0.15000000596046448,
+                0.15000000596046448
+              ],
+              [
+                -0.1550000011920929,
+                0.1550000011920929
+              ]
+            ]
+          },
+          {
+            "object": "SliderPin",
+            "mesh": "SliderPin_EditableMesh",
+            "base_vertices": 80,
+            "base_polygons": 42,
+            "evaluated_polygons": 282,
+            "materials": [
+              "Rig_Pins_Brass"
+            ],
+            "live_modifiers": [
+              "BEVEL"
+            ],
+            "local_bounds": [
+              [
+                -0.15000000596046448,
+                0.15000000596046448
+              ],
+              [
+                -0.15000000596046448,
+                0.15000000596046448
+              ],
+              [
+                -0.1550000011920929,
+                0.1550000011920929
+              ]
+            ]
+          }
+        ],
+        "core_materials": [
+          "Rig_Crank_Teal",
+          "Rig_Pins_Brass",
+          "Rig_Rod_Copper",
+          "Rig_Slider_Blue"
+        ],
+        "additional_visible_editable_objects": 111
+      }
+    },
+    {
+      "name": "packed-resources-no-external-inputs",
+      "status": "PASS",
+      "actual": {
+        "external_input_paths": 0,
+        "linked_libraries": 0,
+        "packed_images": [],
+        "packed_fonts": 0,
+        "packed_sounds": 0,
+        "documented_non_input_or_system_exemptions": []
+      }
+    },
+    {
+      "name": "all-121-forward-evaluated-frames",
+      "status": "FAIL",
+      "reason": "frame 2 rod local+X 3 -> B: [3.998629570007324, 0.0523359589278698, 0.699999988079071] != [3.9981729984283447, 0.0, 0.699999988079071] (error 0.052335959)"
+    },
+    {
+      "name": "all-121-reverse-evaluated-frames-memory-only",
+      "status": "FAIL",
+      "reason": "frame 2 rod local+X 3 -> B: [3.998629570007324, -0.0523359589278698, 0.699999988079071] != [3.9981729984283447, 0.0, 0.699999988079071] (error 0.052335959)"
+    },
+    {
+      "name": "source-file-unchanged",
+      "status": "PASS",
+      "actual": {
+        "sha256": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e"
+      }
+    }
+  ],
+  "sha256_after": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e",
+  "summary": {
+    "passed": 8,
+    "total": 11
+  }
+}

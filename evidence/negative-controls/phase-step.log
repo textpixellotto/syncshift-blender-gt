@@ -1,0 +1,26 @@
+PASS safe-background-reopen
+PASS scene-native-timeline-camera-light
+PASS independent-editable-role-hierarchy
+FAIL editable-native-animation : Phase keys not LINEAR
+PASS native-driver-dependencies
+PASS native-copy-track-constraints
+PASS editable-mesh-live-modifiers-materials
+PASS packed-resources-no-external-inputs
+FAIL all-121-forward-evaluated-frames : frame 2 Phase: [0.0] != [0.05235987755982988] (error 0.052359878)
+FAIL all-121-reverse-evaluated-frames-memory-only : frame 2 Phase: [0.0] != [-0.05235987755982988] (error 0.052359878)
+PASS source-file-unchanged
+SUMMARY 8/11 groups
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+Read blend: "normalized-r2.blend"
+Traceback (most recent call last):
+  File "validate.py", line 405, in <module>
+    main()
+  File "validate.py", line 403, in main
+    need(report["summary"]["passed"]==report["summary"]["total"],"independent validation failed")
+  File "validate.py", line 30, in need
+    raise ValidationError(msg)
+ValidationError: independent validation failed
+
+Error: script failed, file: 'validate.py', exiting.
+
+Blender quit

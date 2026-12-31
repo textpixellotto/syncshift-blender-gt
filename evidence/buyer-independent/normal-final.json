@@ -1,0 +1,590 @@
+{
+  "official": "NOT_VERIFIED",
+  "scope": "actual .blend independently opened, mathematical/resource/native structure only; source license/media/visual and packaging separate",
+  "mode": "normal",
+  "blend_sha256": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e",
+  "checks": [
+    {
+      "id": "C0 actual file opens, exact timeline and disable-autoexec",
+      "pass": true
+    },
+    {
+      "id": "C1 all resources loaded/self-contained",
+      "pass": true
+    },
+    {
+      "id": "C2 native Phase keys and interpolation",
+      "pass": true
+    },
+    {
+      "id": "C2 native actual drivers/constraints",
+      "pass": true
+    },
+    {
+      "id": "C2 C4 actual 121 measured frames and endpoints",
+      "pass": true
+    },
+    {
+      "id": "C2 native bevel and material independently editable",
+      "pass": true
+    },
+    {
+      "id": "C4 controlled reverse temporary copy; no source overwrite",
+      "pass": true
+    }
+  ],
+  "details": {
+    "C0 actual file opens, exact timeline and disable-autoexec": {
+      "file": "normalized-r2.blend",
+      "bytes": 155295,
+      "sha256": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e",
+      "version": "4.5.3 LTS",
+      "frame_start": 1,
+      "frame_end": 121,
+      "fps": 30,
+      "fps_base": 1.0,
+      "autoexecute_preference": false,
+      "camera": "Camera_Product_Orthographic",
+      "resolution": [
+        1280,
+        720,
+        100
+      ],
+      "render_engine": "BLENDER_EEVEE_NEXT"
+    },
+    "C1 all resources loaded/self-contained": {
+      "anchor_visual_meshes": [
+        "VIS_Floating_Plinth",
+        "VIS_Front_Rail_Enamel",
+        "VIS_Rear_Rail_Enamel",
+        "VIS_Rod_Art_Panel_00"
+      ],
+      "native_role_collections": [
+        "GT_Visual_Base",
+        "GT_Visual_Bearing",
+        "GT_Visual_Rails",
+        "GT_Visual_Marks",
+        "GT_Visual_Parade"
+      ],
+      "images": [],
+      "fonts": [
+        {
+          "name": "Bfont Regular",
+          "filepath": "<builtin>",
+          "packed": false
+        }
+      ],
+      "libraries": 0,
+      "movieclips": 0,
+      "sounds": 0,
+      "cachefiles": 0,
+      "render_mesh_count": 68,
+      "mesh_names": [
+        "ConnectingRod",
+        "CrankArm",
+        "SliderBlock",
+        "PivotPin",
+        "CrankPin",
+        "SliderPin",
+        "VIS_Floating_Plinth",
+        "VIS_Recessed_Mid_Band",
+        "VIS_Top_Enamel_Deck",
+        "VIS_Cushioned_Foot_-1.28_-1.07",
+        "VIS_Cushioned_Foot_-1.28_+1.07",
+        "VIS_Cushioned_Foot_+4.24_-1.07",
+        "VIS_Cushioned_Foot_+4.24_+1.07",
+        "VIS_Front_Copper_Inlay",
+        "VIS_Back_Ice_Inlay",
+        "VIS_Phase_Field_Disc",
+        "VIS_Phase_Outer_Champagne",
+        "VIS_Phase_Inner_Blue",
+        "VIS_Pivot_Pedestal",
+        "VIS_Pivot_Ear_Collar",
+        "VIS_Pivot_Inner_Enamel",
+        "VIS_Pivot_Accent_00",
+        "VIS_Pivot_Accent_01",
+        "VIS_Pivot_Accent_02",
+        "VIS_Pivot_Accent_03",
+        "VIS_Pivot_Accent_04",
+        "VIS_Travel_Track_Recess",
+        "VIS_Travel_Trough",
+        "VIS_Front_Rail_Ground",
+        "VIS_Front_Rail_Enamel",
+        "VIS_Front_Rail_Satin_Trace",
+        "VIS_Rear_Rail_Ground",
+        "VIS_Rear_Rail_Enamel",
+        "VIS_Rear_Rail_Satin_Trace",
+        "VIS_Track_Pad_00",
+        "VIS_Track_Pad_01",
+        "VIS_Track_Pad_02",
+        "VIS_Track_Pad_03",
+        "VIS_Track_Pad_04",
+        "VIS_Track_Pad_05",
+        "VIS_Track_End_Frame_00",
+        "VIS_End_Accent_0_-1",
+        "VIS_End_Accent_0_1",
+        "VIS_Track_End_Frame_01",
+        "VIS_End_Accent_1_-1",
+        "VIS_End_Accent_1_1",
+        "VIS_Travel_Index_Plate",
+        "VIS_Exhibit_Identity_Plate",
+        "VIS_Art_Left_Tag",
+        "VIS_Art_Left_Tag_Inlay",
+        "VIS_Rear_Diagram_00",
+        "VIS_Rear_Diagram_01",
+        "VIS_Rear_Diagram_02",
+        "VIS_Deck_Art_Disc_00",
+        "VIS_Deck_Art_Core_00",
+        "VIS_Deck_Art_Disc_01",
+        "VIS_Deck_Art_Core_01",
+        "VIS_Deck_Art_Disc_02",
+        "VIS_Deck_Art_Core_02",
+        "VIS_Deck_Art_Disc_03",
+        "VIS_Deck_Art_Core_03",
+        "VIS_Rod_Art_Panel_00",
+        "VIS_Rod_Art_Panel_01",
+        "VIS_Rod_Art_Panel_02",
+        "VIS_Crank_Art_Inlay",
+        "VIS_Travel_Moving_Pointer",
+        "VIS_Travel_Pointer_Top",
+        "Studio_Floor"
+      ],
+      "materials": [
+        {
+          "name": "Rig_Crank_Teal",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "Rig_Pins_Brass",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "Rig_Rod_Copper",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "Rig_Slider_Blue",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "Studio_Midnight_Graphite",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Abyss_recess",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Deep_teal_enamel",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Graphite_pad",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Honey_enamel",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Mist_ink",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Ocean_graphite",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Pale_blue_inlay",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Satin_icy_steel",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Warm_champagne",
+          "nodes": true,
+          "node_count": 2
+        },
+        {
+          "name": "VISM_Warm_ivory_ink",
+          "nodes": true,
+          "node_count": 2
+        }
+      ],
+      "autostart_texts": []
+    },
+    "C2 native Phase keys and interpolation": {
+      "phase_property_path": "[\"Phase\"]",
+      "keyframes": [
+        {
+          "frame": 1.0,
+          "value": 0.0,
+          "interpolation": "LINEAR"
+        },
+        {
+          "frame": 121.0,
+          "value": 6.2831854820251465,
+          "interpolation": "LINEAR"
+        }
+      ],
+      "action": "Phase_0_to_2pi_Linear"
+    },
+    "C2 native actual drivers/constraints": {
+      "constraints": {
+        "ConnectingRod": [
+          {
+            "name": "Follow pivot location",
+            "type": "COPY_LOCATION",
+            "target": "A",
+            "influence": 1.0,
+            "track_axis": null
+          },
+          {
+            "name": "Aim local +X at target",
+            "type": "DAMPED_TRACK",
+            "target": "B",
+            "influence": 1.0,
+            "track_axis": "TRACK_X"
+          }
+        ],
+        "CrankArm": [
+          {
+            "name": "Follow pivot location",
+            "type": "COPY_LOCATION",
+            "target": "O",
+            "influence": 1.0,
+            "track_axis": null
+          },
+          {
+            "name": "Aim local +X at target",
+            "type": "DAMPED_TRACK",
+            "target": "A",
+            "influence": 1.0,
+            "track_axis": "TRACK_X"
+          }
+        ]
+      },
+      "native_drivers": [
+        {
+          "object": "A",
+          "index": 0,
+          "expression": "cos(p)",
+          "variables": [
+            {
+              "name": "p",
+              "type": "SINGLE_PROP",
+              "target": "Phase",
+              "path": "[\"Phase\"]"
+            }
+          ],
+          "is_simple_expression": true
+        },
+        {
+          "object": "A",
+          "index": 1,
+          "expression": "sin(p)",
+          "variables": [
+            {
+              "name": "p",
+              "type": "SINGLE_PROP",
+              "target": "Phase",
+              "path": "[\"Phase\"]"
+            }
+          ],
+          "is_simple_expression": true
+        },
+        {
+          "object": "B",
+          "index": 0,
+          "expression": "cos(p)+sqrt(9-sin(p)*sin(p))",
+          "variables": [
+            {
+              "name": "p",
+              "type": "SINGLE_PROP",
+              "target": "Phase",
+              "path": "[\"Phase\"]"
+            }
+          ],
+          "is_simple_expression": true
+        }
+      ]
+    },
+    "C2 C4 actual 121 measured frames and endpoints": {
+      "all_121_checked": true,
+      "direction": "normal",
+      "samples": {
+        "1": {
+          "theta": 0.0,
+          "O": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "A": [
+            1.0,
+            0.0,
+            0.699999988079071
+          ],
+          "B": [
+            4.0,
+            0.0,
+            0.699999988079071
+          ],
+          "rod_start": [
+            1.0,
+            0.0,
+            0.699999988079071
+          ],
+          "rod_end": [
+            4.0,
+            0.0,
+            0.699999988079071
+          ],
+          "crank_start": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "crank_end": [
+            1.0,
+            0.0,
+            0.699999988079071
+          ]
+        },
+        "31": {
+          "theta": 1.5707963705062866,
+          "O": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "A": [
+            -4.371138828673793e-08,
+            1.0,
+            0.699999988079071
+          ],
+          "B": [
+            2.8284270763397217,
+            0.0,
+            0.699999988079071
+          ],
+          "rod_start": [
+            -4.371138828673793e-08,
+            1.0,
+            0.699999988079071
+          ],
+          "rod_end": [
+            2.8284270763397217,
+            5.960464477539063e-08,
+            0.699999988079071
+          ],
+          "crank_start": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "crank_end": [
+            -4.371138828673793e-08,
+            1.0,
+            0.699999988079071
+          ]
+        },
+        "61": {
+          "theta": 3.1415927410125732,
+          "O": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "A": [
+            -1.0,
+            -8.742277657347586e-08,
+            0.699999988079071
+          ],
+          "B": [
+            2.0,
+            0.0,
+            0.699999988079071
+          ],
+          "rod_start": [
+            -1.0,
+            -8.742277657347586e-08,
+            0.699999988079071
+          ],
+          "rod_end": [
+            2.0,
+            -8.742277657347586e-08,
+            0.699999988079071
+          ],
+          "crank_start": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "crank_end": [
+            -1.0,
+            -8.742277657347586e-08,
+            0.699999988079071
+          ]
+        },
+        "91": {
+          "theta": 4.71238899230957,
+          "O": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "A": [
+            1.1924880638503055e-08,
+            -1.0,
+            0.699999988079071
+          ],
+          "B": [
+            2.8284270763397217,
+            0.0,
+            0.699999988079071
+          ],
+          "rod_start": [
+            1.1924880638503055e-08,
+            -1.0,
+            0.699999988079071
+          ],
+          "rod_end": [
+            2.8284270763397217,
+            -5.960464477539063e-08,
+            0.699999988079071
+          ],
+          "crank_start": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "crank_end": [
+            -4.371138828673793e-08,
+            -1.0,
+            0.699999988079071
+          ]
+        },
+        "121": {
+          "theta": 6.2831854820251465,
+          "O": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "A": [
+            1.0,
+            1.7484555314695172e-07,
+            0.699999988079071
+          ],
+          "B": [
+            4.0,
+            0.0,
+            0.699999988079071
+          ],
+          "rod_start": [
+            1.0,
+            1.7484555314695172e-07,
+            0.699999988079071
+          ],
+          "rod_end": [
+            4.0,
+            1.7484555314695172e-07,
+            0.699999988079071
+          ],
+          "crank_start": [
+            0.0,
+            0.0,
+            0.699999988079071
+          ],
+          "crank_end": [
+            1.0,
+            1.7484555314695172e-07,
+            0.699999988079071
+          ]
+        }
+      },
+      "min_Bx": 2.0,
+      "max_Bx": 4.0,
+      "max_errors": {
+        "theta": 5.004184098211795e-07,
+        "O": 0.0,
+        "A": 4.814712530792806e-07,
+        "B": 4.76837158203125e-07,
+        "rod_start": 4.814712530792806e-07,
+        "rod_end": 1.678482036629763e-06,
+        "arm_start": 0.0,
+        "arm_end": 1.338971116684723e-06,
+        "rod_length": 3.0795731564836615e-07,
+        "slider_origin": 4.76837158203125e-07,
+        "pivot_pin": 0.0,
+        "crank_pin": 4.814712530792806e-07,
+        "slider_pin": 4.76837158203125e-07
+      },
+      "absolute_euclidean_tolerance": 0.0002
+    },
+    "C2 native bevel and material independently editable": {
+      "distinct_core_mesh_data": true,
+      "native_modifiers": {
+        "ConnectingRod": [
+          [
+            "Editable soft edge",
+            "BEVEL"
+          ]
+        ],
+        "CrankArm": [
+          [
+            "Editable soft edge",
+            "BEVEL"
+          ]
+        ]
+      },
+      "bevel_test": {
+        "name": "Editable soft edge",
+        "before": 0.04500000178813934,
+        "changed": 0.03285000130534172,
+        "evaluated_shape_changed": true,
+        "restored": 0.04500000178813934
+      },
+      "material_test": {
+        "name": "Rig_Rod_Copper",
+        "roughness_before": 0.30000001192092896,
+        "changed": 0.17,
+        "restored": 0.30000001192092896
+      }
+    },
+    "C4 controlled reverse temporary copy; no source overwrite": {
+      "reverse_copy_name": "buyer-reverse-privacy-r2.blend",
+      "reverse_copy_sha256": "15772a9f4ac52baa31912ccd468f998501909a97c88bc18d806b550bf70dfb80",
+      "in_memory_A31": [
+        -4.371138828673793e-08,
+        -1.0,
+        0.699999988079071
+      ],
+      "in_memory_B31": [
+        2.8284270763397217,
+        0.0,
+        0.699999988079071
+      ],
+      "requires_separate_process_reopen": true
+    }
+  },
+  "failures": [],
+  "passed": 7,
+  "total": 7
+}

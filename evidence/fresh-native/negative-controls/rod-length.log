@@ -1,0 +1,26 @@
+PASS safe-background-reopen
+PASS scene-native-timeline-camera-light
+PASS independent-editable-role-hierarchy
+PASS editable-native-animation
+PASS native-driver-dependencies
+PASS native-copy-track-constraints
+PASS editable-mesh-live-modifiers-materials
+PASS packed-resources-no-external-inputs
+FAIL all-121-forward-evaluated-frames : frame 1 rod local+X 3 -> B: [3.4000000953674316, 0.0, 0.699999988079071] != [4.0, 0.0, 0.699999988079071] (error 0.5999999)
+FAIL all-121-reverse-evaluated-frames-memory-only : frame 1 rod local+X 3 -> B: [3.4000000953674316, 0.0, 0.699999988079071] != [4.0, 0.0, 0.699999988079071] (error 0.5999999)
+PASS source-file-unchanged
+SUMMARY 9/11 groups
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+Read blend: "SyncShift_GT.blend"
+Traceback (most recent call last):
+  File "validate.py", line 405, in <module>
+    main()
+  File "validate.py", line 403, in main
+    need(report["summary"]["passed"]==report["summary"]["total"],"independent validation failed")
+  File "validate.py", line 30, in need
+    raise ValidationError(msg)
+ValidationError: independent validation failed
+
+Error: script failed, file: 'validate.py', exiting.
+
+Blender quit

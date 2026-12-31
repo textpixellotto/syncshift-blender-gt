@@ -1,0 +1,57 @@
+{
+  "purpose": "Private candidate. Not submitted. Readable evidence supplement for the exact already-delivered SyncShift R2 release.",
+  "task_id": "23782",
+  "official_acceptance": "NOT_VERIFIED",
+  "commit": "88340897cabe1795133be0168016bd35bdf9fe60",
+  "original_zip_sha256": "532c5643b47f6b8555be4bfecb70984af69f6caa64529e5715da8d4abac671fe",
+  "original_native_sha256": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e",
+  "original_media_sha256": "201fb7066547407803fe01c1754eca5bb558ed68562b0f01828b3d9ecffdcac5",
+  "original_release_crc_members": 64,
+  "strict_manifest_original_result": "63/63 SHA-256 checked against exact original ZIP",
+  "fresh_check_scope": "Recomputed expected values from the 242 previously archived evaluated frames using original frozen mathematics, then located installed Blender 4.5.3 LTS and re-ran native checks in a new extraction of original public R2. Actual Blender processes exited zero: native 11/11, independent normal 7/7 and separately saved reverse copy reopened 5/5; six real negative controls each rejected with nonzero as expected. Fresh scene source hash stayed identical. No fresh render or video re-encoding; archived media evidence refers to same original bytes.",
+  "fresh_report_recomputation": {
+    "all-121-forward-evaluated-frames": {
+      "archived_rows": 121,
+      "max_recomputed_error": 1.6093254089355469e-06,
+      "tolerance": 3e-05
+    },
+    "all-121-reverse-evaluated-frames-memory-only": {
+      "archived_rows": 121,
+      "max_recomputed_error": 1.6093254089355469e-06,
+      "tolerance": 3e-05
+    }
+  },
+  "archived_report_sha256": "b271da3a98961ef3d446e25f05a1f822ab1b240a5dd13ca98b12aa441fce603b",
+  "historic_native_report": "11/11 on same native SHA; separately saved reverse file reopened with 5/5; normal independent run 7/7; six deliberately faulty cases rejected. Historical reports and logs included separately, not new Blender results.",
+  "privacy_scope": "Only pre-existing delivered R2 members plus new independent reports, summaries and manifest selected. Private reverse scene and original full .blend, original MP4, original full ZIP and private reviews omitted. Included text and reports passed a limited sensitive-pattern scan; no claim of perfect privacy for arbitrary data. Four keyframes are already cleaned R2 rendered data.",
+  "change_policy": "Original artifacts, commit, submitted order, and actual platform remain unchanged. No public release or resubmission.",
+  "fresh_native_actual_execution": {
+    "blender": "4.5.3 LTS (67807e1800cc)",
+    "original_native_sha256": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e",
+    "native_summary": {
+      "passed": 11,
+      "total": 11
+    },
+    "native_exit": 0,
+    "normal": {
+      "passed": 7,
+      "total": 7,
+      "exit": 0
+    },
+    "reverse": {
+      "passed": 5,
+      "total": 5,
+      "exit": 0,
+      "separate_private_copy_reopened_sha256": "ce530a801bbd2ab4837b7c9114eaf11f54d870a81b0d6c242914f9154b12b104"
+    },
+    "negative": {
+      "caught": 6,
+      "total": 6,
+      "validator_exit": 0,
+      "source_file_unchanged": true
+    },
+    "fresh_logs": "evidence/fresh-native/",
+    "full_original_manifest_after_execution": "63/63, no errors",
+    "rendered_frames_today": false
+  }
+}

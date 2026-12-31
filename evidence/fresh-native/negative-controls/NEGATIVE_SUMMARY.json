@@ -1,0 +1,65 @@
+{
+  "blend": "SyncShift_GT.blend",
+  "blend_sha256_before": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e",
+  "blend_sha256_after": "a4351e81fbe0343963fa9f015754a92889f861baefb55b9590f8d810e5c4049e",
+  "validator_sha256": "7371d5a37601d86c2a2b96b5c0fdd9ebdc8d4a3b72f2e9d4b1388499fc38de84",
+  "negative_results": {
+    "rod-length": {
+      "expected_group": "all-121-forward-evaluated-frames",
+      "actual": "FAIL",
+      "reason": "frame 1 rod local+X 3 -> B: [3.4000000953674316, 0.0, 0.699999988079071] != [4.0, 0.0, 0.699999988079071] (error 0.5999999)",
+      "exit": 1,
+      "caught": true,
+      "json": "rod-length.json",
+      "log": "rod-length.log"
+    },
+    "phase-step": {
+      "expected_group": "editable-native-animation",
+      "actual": "FAIL",
+      "reason": "Phase keys not LINEAR",
+      "exit": 1,
+      "caught": true,
+      "json": "phase-step.json",
+      "log": "phase-step.log"
+    },
+    "absent-constraint": {
+      "expected_group": "native-copy-track-constraints",
+      "actual": "FAIL",
+      "reason": "ConnectingRod: expected two native constraints",
+      "exit": 1,
+      "caught": true,
+      "json": "absent-constraint.json",
+      "log": "absent-constraint.log"
+    },
+    "muted-driver": {
+      "expected_group": "native-driver-dependencies",
+      "actual": "FAIL",
+      "reason": "muted/invalid driver A",
+      "exit": 1,
+      "caught": true,
+      "json": "muted-driver.json",
+      "log": "muted-driver.log"
+    },
+    "unpacked-image": {
+      "expected_group": "packed-resources-no-external-inputs",
+      "actual": "FAIL",
+      "reason": "unpacked external image input NEGATIVE_missing_input",
+      "exit": 1,
+      "caught": true,
+      "json": "unpacked-image.json",
+      "log": "unpacked-image.log"
+    },
+    "hidden-core": {
+      "expected_group": "editable-mesh-live-modifiers-materials",
+      "actual": "FAIL",
+      "reason": "ConnectingRod: core object hidden",
+      "exit": 1,
+      "caught": true,
+      "json": "hidden-core.json",
+      "log": "hidden-core.log"
+    }
+  },
+  "caught": 6,
+  "total": 6,
+  "file_unchanged": true
+}

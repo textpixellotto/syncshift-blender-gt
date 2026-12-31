@@ -1,0 +1,91 @@
+{
+  "official": "NOT_VERIFIED",
+  "mp4": {
+    "file": "preview.mp4",
+    "sha256": "201fb7066547407803fe01c1754eca5bb558ed68562b0f01828b3d9ecffdcac5",
+    "bytes": 898677,
+    "codec": "h264",
+    "resolution": [
+      1280,
+      720
+    ],
+    "fps": "30/1",
+    "duration": "4.000000",
+    "decoded_frames": 120,
+    "audio_streams": 0,
+    "decode_errors": 0
+  },
+  "video_frame_sample_indices_zero_based": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    119
+  ],
+  "motion": {
+    "pairs_gt_0_01": 119,
+    "median_adjacent_rgb_mae": 0.775962,
+    "maximum_adjacent_rgb_mae": 1.263155,
+    "first_last_display_frame_rgb_mae": 1.354125,
+    "note": "frame121 excluded from encoded loop; first vs display frame120 not required identical"
+  },
+  "images": [
+    {
+      "file": "frame-0001.png",
+      "sha256": "a83a83f7745fdc15000e72d2cb239fc9d72f4edfad53435730b6dd7e51450639",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "nearest_sample_rgb_mae": [
+        0,
+        2.3046
+      ],
+      "note": "sample matching informative only; image may genuine distinct camera detail"
+    },
+    {
+      "file": "frame-0031.png",
+      "sha256": "f5d10068d3091959f6d47d471981ede44de25ba3028bb60b614e6f93f19e23d5",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "nearest_sample_rgb_mae": [
+        30,
+        2.2884
+      ],
+      "note": "sample matching informative only; image may genuine distinct camera detail"
+    },
+    {
+      "file": "frame-0061.png",
+      "sha256": "55dad548f17632cd3ff40170957d3d5f7234f93678b16b2a9d3657c3ab678a44",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "nearest_sample_rgb_mae": [
+        60,
+        2.2735
+      ],
+      "note": "sample matching informative only; image may genuine distinct camera detail"
+    },
+    {
+      "file": "frame-0091.png",
+      "sha256": "fa0a45957a2a90d2480823ef3ae5ac6252c751372a44d24aa764c55fcbb1619e",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "nearest_sample_rgb_mae": [
+        90,
+        2.2637
+      ],
+      "note": "sample matching informative only; image may genuine distinct camera detail"
+    }
+  ],
+  "scope": "technical decode and actual extracted contact sheets; visual final verdict separate"
+}

@@ -1,0 +1,10 @@
+PASS C0 actual file opens, exact timeline and disable-autoexec
+PASS C1 all resources loaded/self-contained
+PASS C2 native Phase keys and interpolation
+PASS C2 native actual drivers/constraints
+PASS C2 C4 actual 121 measured frames and endpoints
+BLENDER_BUYER_REVERSE 5/5 PASS
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+Read blend: "<ORDER_ROOT>\buyer\blend-privacy-r2-ba633b2e\buyer-reverse-privacy-r2.blend"
+
+Blender quit

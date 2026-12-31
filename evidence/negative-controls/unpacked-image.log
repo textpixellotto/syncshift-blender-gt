@@ -1,0 +1,26 @@
+PASS safe-background-reopen
+PASS scene-native-timeline-camera-light
+PASS independent-editable-role-hierarchy
+PASS editable-native-animation
+PASS native-driver-dependencies
+PASS native-copy-track-constraints
+PASS editable-mesh-live-modifiers-materials
+FAIL packed-resources-no-external-inputs : unpacked external image input NEGATIVE_missing_input
+PASS all-121-forward-evaluated-frames
+PASS all-121-reverse-evaluated-frames-memory-only
+PASS source-file-unchanged
+SUMMARY 10/11 groups
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+Read blend: "normalized-r2.blend"
+Traceback (most recent call last):
+  File "validate.py", line 405, in <module>
+    main()
+  File "validate.py", line 403, in main
+    need(report["summary"]["passed"]==report["summary"]["total"],"independent validation failed")
+  File "validate.py", line 30, in need
+    raise ValidationError(msg)
+ValidationError: independent validation failed
+
+Error: script failed, file: 'validate.py', exiting.
+
+Blender quit
